@@ -1,5 +1,5 @@
 <?php
-$dsn = 'mysql:host=127.0.0.1;port=3308;dbname=veille_hub;charset=utf8mb4';
+$dsn = 'mysql:host=127.0.0.1;port=3307;dbname=veille_hub;charset=utf8mb4';
 
 try{
 

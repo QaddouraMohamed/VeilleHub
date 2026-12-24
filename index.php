@@ -1,3 +1,12 @@
+<?php
+require __DIR__ . '/config/database.php';
+
+$learners = $pdo->query('SELECT COUNT(id) FROM learners')->fetchColumn();
+$subjects = $pdo->query('SELECT COUNT(id) FROM subjects')->fetchColumn();
+$presentations = $pdo->query('SELECT COUNT(id) FROM presentations')->fetchColumn();
+$avg_notes = $pdo->query('SELECT ROUND(AVG(note), 2) FROM presentations')->fetchColumn();
+?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -31,19 +40,19 @@
 <!-- Chiffres clés -->
 <section class="kpis">
     <div class="kpi">
-        <div class="kpi-value">18</div>
+        <div class="kpi-value"><?=$learners?></div>
         <div class="kpi-label">Apprenants</div>
     </div>
     <div class="kpi">
-        <div class="kpi-value">12</div>
+        <div class="kpi-value"><?=$subjects?></div>
         <div class="kpi-label">Sujets de veille</div>
     </div>
     <div class="kpi">
-        <div class="kpi-value">25</div>
+        <div class="kpi-value"><?=$presentations?></div>
         <div class="kpi-label">Présentations</div>
     </div>
     <div class="kpi">
-        <div class="kpi-value">14.3</div>
+        <div class="kpi-value"><?=$avg_notes?></div>
         <div class="kpi-label">Note moyenne / 20</div>
     </div>
 </section>

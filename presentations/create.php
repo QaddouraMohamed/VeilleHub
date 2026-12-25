@@ -7,18 +7,7 @@
     <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-<!-- Barre de navigation -->
-<header class="topbar">
-    <div class="topbar-inner">
-        <a class="brand" href="../index.html">Veille<span>Hub</span></a>
-        <nav class="nav">
-            <a href="../index.html">Statistiques</a>
-            <a href="../sujets/index.html">Sujets</a>
-            <a href="../apprenants/index.html">Apprenants</a>
-            <a href="../presentations/index.html">Présentations</a>
-        </nav>
-    </div>
-</header>
+<?php require __DIR__ . '/../includes/header.php'?>
 <main class="container">
 <!-- Titre de la page -->
 <div class="page-head">
@@ -26,7 +15,7 @@
         <h1>Planifier une présentation</h1>
         <p class="subtitle">Choisir un apprenant, un sujet et une date.</p>
     </div>
-    <a class="btn btn-light" href="../presentations/index.html">← Retour à la liste</a>
+    <a class="btn btn-light" href="../presentations/index.php">← Retour à la liste</a>
 </div>
 
 <!-- Message d'erreur -->
@@ -66,7 +55,7 @@
 
         <div class="form-actions">
             <button class="btn" type="submit">Planifier</button>
-            <a class="btn btn-light" href="../presentations/index.html">Annuler</a>
+            <a class="btn btn-light" href="../presentations/index.php">Annuler</a>
         </div>
     </form>
 </section>
